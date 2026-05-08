@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Фотогалерея — Снежный барс в Кыргызстане</title>
+    <link rel="stylesheet" href="style3.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="page-header">
+        <div class="container header-container">
+            <div class="header-nav">
+                <a href="index.html" class="back-link">← На главную</a>
+                <a href="./bars.html" class="back-link">Всё о барсах →</a>
+            </div>
+            <span class="header-badge">📸 ФОТОЛОВУШКИ · ПОЛЕВЫЕ ДНЕВНИКИ</span>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-bg" id="heroBgSection">
+            <div class="hero-bg__overlay"></div>
+            <div class="container hero-bg__container">
+                <div class="hero-bg__content">
+                    <span class="overline">🎞️ За кадром</span>
+                    <h1>Как снимают<br>снежного барса?</h1>
+                    <p>Фотоловушки, скрытые тропы, недели ожидания — и один кадр, который спасает целый вид.</p>
+                    <div class="hero-stats">
+                        <div><strong>150+</strong> фотоловушек</div>
+                        <div><strong>12 000+</strong> ночей</div>
+                        <div><strong>47</strong> барсов</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section gallery-main">
+            <div class="container">
+                <div class="section__header">
+                    <span class="overline">🖼️ Моменты дикой природы</span>
+                    <h2>Барсы в объективе</h2>
+                    <p class="section__lead">Снимки из заповедников «Сарычат-Эрташ», «Кум-Тор» и Нарынской области</p>
+                </div>
+                <div class="gallery-expanded" id="expandedGallery"></div>
+            </div>
+        </section>
+
+        <section class="parallax-section" id="parallaxSection">
+            <div class="parallax__overlay"></div>
+            <div class="container parallax__container">
+                <div class="parallax__content">
+                    <span class="overline">🏔️ Стратегия выживания</span>
+                    <h2>Каждый барс на счету</h2>
+                    <p>В Кыргызстане работает программа мониторинга, которая отслеживает каждую особь. Учёные дают имена барсам, изучают их маршруты и здоровье.</p>
+                    <div class="parallax__quote">«Мы знаем каждого барса в заповеднике по рисунку пятен — это как отпечатки пальцев»</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section stories">
+            <div class="container">
+                <div class="section__header">
+                    <span class="overline">📖 Полевые дневники</span>
+                    <h2>Реальные истории</h2>
+                </div>
+                <div class="stories-grid" id="storiesGrid"></div>
+            </div>
+        </section>
+
+        <section class="section how-it-works">
+            <div class="container">
+                <div class="split-layout">
+                    <div class="split-content">
+                        <span class="overline">📡 Технологии</span>
+                        <h2>Как работают фотоловушки?</h2>
+                        <ul class="tech-list">
+                            <li>🔴 <strong>Инфракрасные датчики</strong> — на тепло и движение</li>
+                            <li>🔋 <strong>Автономность</strong> — до 6 месяцев</li>
+                            <li>📡 <strong>Спутниковая передача</strong> — фото в реальном времени</li>
+                            <li>🌙 <strong>ИК-подсветка</strong> — невидимая для зверей</li>
+                            <li>❄️ <strong>Морозостойкость</strong> — до -40°C</li>
+                        </ul>
+                        <div class="tech-fact">Первый снимок барса в КР — 2012 год, заповедник «Сарычат-Эрташ»</div>
+                    </div>
+                    <div class="split-image" id="techImage"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section sightings">
+            <div class="container">
+                <div class="section__header">
+                    <span class="overline">📍 Где замечен</span>
+                    <h2>Последние встречи с ирбисом</h2>
+                </div>
+                <div class="sightings-grid" id="sightingsGrid"></div>
+            </div>
+        </section>
+
+        <section class="hero-bg cta-bg" id="ctaBgSection">
+            <div class="hero-bg__overlay dark"></div>
+            <div class="container hero-bg__container">
+                <div class="hero-bg__content center">
+                    <span class="overline">💚 Ваша помощь нужна</span>
+                    <h2>Станьте хранителем гор</h2>
+                    <p>Пожертвуйте на программу защиты снежного барса или станьте волонтёром в заповеднике.</p>
+                    <button class="cta-button" id="ctaHelpBtn">Поддержать сейчас →</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer__content">
+            <div>© 2025 · Snow Leopard Conservation</div>
+            <div class="footer__nav">
+                <a href="index.html">Главная</a>
+                <a href="./bars.html">О барсах</a>
+                <a href="./3claid.html">Фотогалерея</a>
+            </div>
+        </div>
+    </footer>
+
+    <div class="toast-message" id="toast"></div>
+    <script src="script3.js"></script>
+</body>
+</html>
